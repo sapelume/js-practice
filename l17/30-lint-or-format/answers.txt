@@ -1,0 +1,14 @@
+# কাজ: ESLint না Prettier?
+# কী করবে: প্রতিটা সমস্যা কে ধরবে বা ঠিক করবে? লেখো ESLint বা Prettier।
+# কীভাবে: আগে code পড়ো, চালাবে না। নিচে output-এর প্রতিটা লাইন ক্রমে লেখো।
+# তারপর চালিয়ে মেলাও।
+# যাচাই: js-practice folder থেকে terminal-এ  npm run test:l17
+# পুরো নির্দেশ আর উদাহরণ: এই folder-এর README.md
+#
+# 1. এক file-এ কোথাও 2 space, কোথাও 4 space indent
+# 2. একটা variable বানানো হয়েছে, কোথাও ব্যবহার হয়নি
+# 3. কোথাও single quote, কোথাও double quote
+# 4. `if (x == "5")`
+# 5. একটা লাইন 200 অক্ষর লম্বা
+# 6. নেই এমন variable ব্যবহার (`totl`, অথচ আছে `total`)
+# উত্তর নিচে, প্রতি লাইনে একটা:

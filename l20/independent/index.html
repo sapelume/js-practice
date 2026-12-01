@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>expense</title>
+  <link rel="stylesheet" href="../ui.css">
+</head>
+<body>
+  <h2>খরচের খাতা</h2>
+  <form id="expense" novalidate>
+    <label for="what">কী কিনলে</label>
+    <input id="what" name="what">
+    <label for="amount">কত টাকা</label>
+    <input id="amount" name="amount" inputmode="numeric">
+    <button type="submit">যোগ করো</button>
+  </form>
+  <p id="error" role="alert"></p>
+  <ul id="items"></ul>
+  <p id="total" role="status" aria-live="polite">মোট 0 টাকা</p>
+  <button type="button" id="clear">সব মুছে ফেলো</button>
+  <script type="module" src="main.js"></script>
+</body>
+</html>

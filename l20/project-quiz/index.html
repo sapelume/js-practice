@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dev কুইজ · Backend-এর পথে</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Inter:wght@500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="stage">
+    <main class="quiz" id="quiz">
+      <header class="quiz-top">
+        <div class="brand">
+          <span class="logo" aria-hidden="true">{ }</span>
+          <span>Dev কুইজ</span>
+        </div>
+        <span class="chip" id="score-chip">Score 0</span>
+      </header>
+
+      <div class="progress" aria-hidden="true"><div class="progress-fill" id="progress-bar"></div></div>
+
+      <!-- Level 1: শুরুর পর্দা -->
+      <section class="screen" id="start-screen">
+        <p class="kicker">M1 · Lesson 20</p>
+        <h1>Backend-এর পথে, তুমি কতটা তৈরি?</h1>
+        <p class="lead">8টা প্রশ্ন, M1-এর সব কিছু থেকে। প্রতিটার পরে ছোট্ট ব্যাখ্যা। সেরা score মনে থাকবে।</p>
+        <ul class="rules">
+          <li><span>⚡</span> প্রতিটা প্রশ্নে একবার চেষ্টা</li>
+          <li><span>⌨️</span> চাইলে keyboard-এ 1–4 চাপো</li>
+          <li><span>🏆</span> নিজের রেকর্ড নিজেই ভাঙো</li>
+        </ul>
+        <button type="button" class="btn-primary" id="start">শুরু করি →</button>
+      </section>
+
+      <!-- Level 2–3: প্রশ্নের পর্দা -->
+      <section class="screen" id="question-screen" hidden>
+        <div class="q-meta">
+          <span class="q-topic" id="q-topic"></span>
+          <span class="q-count" id="progress-text"></span>
+        </div>
+        <h2 class="q-text" id="q-text"></h2>
+        <div class="options" id="options"></div>
+        <p class="feedback" id="feedback" role="status" aria-live="polite"></p>
+        <button type="button" class="btn-primary" id="next" hidden>পরের প্রশ্ন →</button>
+      </section>
+
+      <!-- Level 4–5: ফলের পর্দা -->
+      <section class="screen result" id="result-screen" hidden>
+        <div class="medal" aria-hidden="true">
+          <div class="medal-ring"><span id="final-score">0/8</span></div>
+        </div>
+        <h2 id="result-title"></h2>
+        <p class="lead" id="result-msg"></p>
+        <p class="best" id="best"></p>
+        <button type="button" class="btn-primary" id="restart">আবার খেলি ↻</button>
+      </section>
+    </main>
+    <p class="credit">Sapelume · তোমার নিজের লেখা JavaScript দিয়ে চলছে</p>
+  </div>
+  <script type="module" src="main.js"></script>
+</body>
+</html>

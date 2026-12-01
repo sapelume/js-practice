@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>signup</title>
+  <link rel="stylesheet" href="../ui.css">
+</head>
+<body>
+  <form id="signup" novalidate>
+    <label for="name">নাম</label>
+    <input id="name" name="name">
+    <p class="error" id="name-error"></p>
+    <label for="email">Email</label>
+    <input id="email" name="email" type="email">
+    <p class="error" id="email-error"></p>
+    <button type="submit">যোগ দাও</button>
+  </form>
+  <p id="status" role="status" aria-live="polite"></p>
+  <script type="module" src="main.js"></script>
+</body>
+</html>

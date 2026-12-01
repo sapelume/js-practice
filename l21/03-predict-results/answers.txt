@@ -1,0 +1,14 @@
+# কাজ: কোন test সবুজ?
+# কী করবে: pass.js আর pass-tests.js পড়ো (চালাবে না)। প্রতিটা test pass না
+# fail? তারপর node --test pass-tests.js চালিয়ে মেলাও।
+# কীভাবে: আগে code পড়ো, চালাবে না। নিচে output-এর প্রতিটা লাইন ক্রমে লেখো।
+# তারপর চালিয়ে মেলাও।
+# যাচাই: js-practice folder থেকে terminal-এ  npm run test:l21
+# পুরো নির্দেশ আর উদাহরণ: এই folder-এর README.md
+#
+# 1. test ক
+# 2. test খ
+# 3. test গ
+# 4. test ঘ
+# 5. test ঙ
+# উত্তর নিচে, প্রতি লাইনে একটা:

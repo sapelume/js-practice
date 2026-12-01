@@ -1,0 +1,12 @@
+const a = [1, 2];
+const b = a;
+b.push(3);
+console.log(a.length);
+const c = [...a];
+c.push(4);
+console.log(a.length, c.length);
+console.log(a === b, a === c);
+let x = 5;
+let y = x;
+x = 10;
+console.log(y);

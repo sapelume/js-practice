@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>রিনার Task Board</title>
+  <link rel="icon" href="data:," />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip" href="#list">তালিকায় যাও</a>
+
+  <header class="top">
+    <div class="brand">
+      <span class="logo" aria-hidden="true">✓</span>
+      <div>
+        <h1>রিনার Task Board</h1>
+        <p class="sub">UI তৈরি দেওয়া। কাজ করবে তোমার লেখা <code>TaskManager</code> দিয়ে।</p>
+      </div>
+    </div>
+    <button class="ghost" id="contract-toggle" aria-expanded="false" aria-controls="contract">চুক্তি check</button>
+  </header>
+
+  <section id="contract" class="contract" hidden aria-label="TaskManager-এর চুক্তি"></section>
+  <div id="boot-error" class="boot-error" role="alert" hidden></div>
+
+  <main id="app" class="wrap" hidden>
+    <section class="stats" aria-label="আজকের হিসাব">
+      <div class="stat"><span class="n" id="s-total">0</span><span class="l">মোট</span></div>
+      <div class="stat"><span class="n" id="s-done">0</span><span class="l">শেষ</span></div>
+      <div class="stat"><span class="n" id="s-open">0</span><span class="l">বাকি</span></div>
+      <div class="stat warn"><span class="n" id="s-overdue">0</span><span class="l">দেরি</span></div>
+      <div class="stat wide">
+        <div class="row"><span class="l">শেষের হার</span><span class="n sm" id="s-percent">0%</span></div>
+        <div class="bar" role="progressbar" aria-labelledby="s-percent" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span id="s-bar"></span></div>
+      </div>
+    </section>
+
+    <form id="add" class="card add" novalidate>
+      <label class="grow">
+        <span class="lab">নতুন task</span>
+        <input id="add-title" name="title" autocomplete="off" placeholder="যেমন: গ্যাসের বিল দেওয়া" />
+      </label>
+      <label>
+        <span class="lab">Priority</span>
+        <select id="add-priority" name="priority">
+          <option value="medium">medium</option>
+          <option value="high">high</option>
+          <option value="low">low</option>
+        </select>
+      </label>
+      <label>
+        <span class="lab">Due (ঐচ্ছিক)</span>
+        <input id="add-due" name="due" type="date" />
+      </label>
+      <button class="primary" type="submit">যোগ করো</button>
+    </form>
+
+    <section class="filters" aria-label="Filter আর sort">
+      <div class="seg" role="group" aria-label="Status">
+        <button type="button" data-status="all" aria-pressed="true">সব</button>
+        <button type="button" data-status="open" aria-pressed="false">বাকি</button>
+        <button type="button" data-status="done" aria-pressed="false">শেষ</button>
+      </div>
+      <label class="inline">
+        <span>Priority</span>
+        <select id="f-priority">
+          <option value="">সব</option>
+          <option value="high">high</option>
+          <option value="medium">medium</option>
+          <option value="low">low</option>
+        </select>
+      </label>
+      <label class="inline">
+        <span>Sort</span>
+        <select id="f-sort">
+          <option value="created">created</option>
+          <option value="due">due</option>
+          <option value="priority">priority</option>
+        </select>
+      </label>
+    </section>
+
+    <ul id="list" class="list" aria-live="polite"></ul>
+    <p id="empty" class="empty" hidden>এই filter-এ কোনো task নেই।</p>
+
+    <footer class="tools">
+      <label class="ghost file">
+        <input type="file" id="import" accept=".json,application/json" />
+        tasks.json খোলো
+      </label>
+      <button class="ghost" type="button" id="export">tasks.json নামাও</button>
+      <button class="ghost danger" type="button" id="reset">সব মুছে নতুন করে শুরু</button>
+      <span class="note">Data থাকে এই browser-এ (localStorage)। CLI-এর <code>tasks.json</code> খুলে এখানে দেখতে পারো।</span>
+    </footer>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

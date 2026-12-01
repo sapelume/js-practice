@@ -1,0 +1,20 @@
+# কাজ: DOM-এর গাছ পড়া
+# কী করবে: index.html পড়ে গাছটা মাথায় আঁকো, তারপর প্রশ্নের উত্তর দাও (tag
+# ছোট হাতে, যেমন ul)। চাইলে Live Server-এ খুলে DevTools-এর Elements tab-এ
+# মেলাও।
+# ধাপ:
+#   1. README-র প্রশ্নগুলো পড়ো।
+#   2. answers.txt-এ প্রতিটা প্রশ্নের উত্তর এক লাইনে, ক্রমে (নমুনার মতো একটা
+#   শব্দে)।
+#   3. npm run test:l20।
+# কোথায় লিখবে: নিচে ✏️ চিহ্ন দেওয়া জায়গা থেকে।
+# যাচাই: js-practice folder থেকে terminal-এ  npm run test:l20
+# পুরো নির্দেশ আর উদাহরণ: এই folder-এর README.md
+#
+# 1. `#list`-এর ভেতরে কয়টা `li`?
+# 2. `#list`-এর parent (ঠিক উপরের) element-এর tag?
+# 3. `main`-এর প্রথম child element-এর tag?
+# 4. `.sale` class কোন জিনিসে? (লেখাটা)
+# 5. `#count`-এর parent-এর tag?
+# 6. `document.querySelector(".item")`-এর লেখা?
+# উত্তর নিচে, প্রতি লাইনে একটা:

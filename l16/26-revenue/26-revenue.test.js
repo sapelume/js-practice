@@ -1,0 +1,15 @@
+const test = require("node:test");
+const assert = require("node:assert");
+const path = require("node:path");
+const { run, runsClean, expectLines, expectError, source, answers, expectCall, evalIn, expectLogs } = require("../../tools/check.js");
+const F = (n) => path.join(__dirname, n);
+
+test("[l16/26-revenue] ফল: revenueOf([{\"customer\": \"নীলা\", \"area\": \"রামপুরা\", \"qty\": 2, \"price\": ", () => {
+  assert.strictEqual(evalIn(F("revenue.js"), "JSON.stringify(revenueOf([{\"customer\": \"নীলা\", \"area\": \"রামপুরা\", \"qty\": 2, \"price\": 120}, {\"customer\": \"সুমি\", \"area\": \"বনশ্রী\", \"qty\": 1, \"price\": 150}, {\"customer\": \"নীলা\", \"area\": \"রামপুরা\", \"qty\": 3, \"price\": 120}, {\"customer\": \"রাকিব\", \"area\": \"মালিবাগ\", \"qty\": 1, \"price\": 200}], \"রামপুরা\"))").value, "600", "`JSON.stringify(revenueOf([{\"customer\": \"নীলা\", \"area\": \"রামপুরা\", \"qty\": 2, \"price\": 120}, {\"customer\": \"সুমি\", \"area\": \"বনশ্রী\", \"qty\": 1, \"price\": 150}, {\"customer\": \"নীলা\", \"area\": \"রামপুরা\", \"qty\": 3, \"price\": 120}, {\"customer\": \"রাকিব\", \"area\": \"মালিবাগ\", \"qty\": 1, \"price\": 200}], \"রামপুরা\"))` → আশা ছিল \"600\"");
+});
+test("[l16/26-revenue] ফল: revenueOf([{\"customer\": \"নীলা\", \"area\": \"রামপুরা\", \"qty\": 2, \"price\": ", () => {
+  assert.strictEqual(evalIn(F("revenue.js"), "JSON.stringify(revenueOf([{\"customer\": \"নীলা\", \"area\": \"রামপুরা\", \"qty\": 2, \"price\": 120}, {\"customer\": \"সুমি\", \"area\": \"বনশ্রী\", \"qty\": 1, \"price\": 150}, {\"customer\": \"নীলা\", \"area\": \"রামপুরা\", \"qty\": 3, \"price\": 120}, {\"customer\": \"রাকিব\", \"area\": \"মালিবাগ\", \"qty\": 1, \"price\": 200}], \"মালিবাগ\"))").value, "200", "`JSON.stringify(revenueOf([{\"customer\": \"নীলা\", \"area\": \"রামপুরা\", \"qty\": 2, \"price\": 120}, {\"customer\": \"সুমি\", \"area\": \"বনশ্রী\", \"qty\": 1, \"price\": 150}, {\"customer\": \"নীলা\", \"area\": \"রামপুরা\", \"qty\": 3, \"price\": 120}, {\"customer\": \"রাকিব\", \"area\": \"মালিবাগ\", \"qty\": 1, \"price\": 200}], \"মালিবাগ\"))` → আশা ছিল \"200\"");
+});
+test("[l16/26-revenue] ফল: revenueOf([{\"customer\": \"নীলা\", \"area\": \"রামপুরা\", \"qty\": 2, \"price\": ", () => {
+  assert.strictEqual(evalIn(F("revenue.js"), "JSON.stringify(revenueOf([{\"customer\": \"নীলা\", \"area\": \"রামপুরা\", \"qty\": 2, \"price\": 120}, {\"customer\": \"সুমি\", \"area\": \"বনশ্রী\", \"qty\": 1, \"price\": 150}, {\"customer\": \"নীলা\", \"area\": \"রামপুরা\", \"qty\": 3, \"price\": 120}, {\"customer\": \"রাকিব\", \"area\": \"মালিবাগ\", \"qty\": 1, \"price\": 200}], \"উত্তরা\"))").value, "0", "`JSON.stringify(revenueOf([{\"customer\": \"নীলা\", \"area\": \"রামপুরা\", \"qty\": 2, \"price\": 120}, {\"customer\": \"সুমি\", \"area\": \"বনশ্রী\", \"qty\": 1, \"price\": 150}, {\"customer\": \"নীলা\", \"area\": \"রামপুরা\", \"qty\": 3, \"price\": 120}, {\"customer\": \"রাকিব\", \"area\": \"মালিবাগ\", \"qty\": 1, \"price\": 200}], \"উত্তরা\"))` → আশা ছিল \"0\"");
+});

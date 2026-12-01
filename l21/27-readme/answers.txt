@@ -1,0 +1,19 @@
+# কাজ: README-তে কী থাকবে?
+# কী করবে: capstone-এর README-তে প্রতিটা অংশ রাখো না বাদ?
+# ধাপ:
+#   1. README-র প্রশ্নগুলো পড়ো।
+#   2. answers.txt-এ প্রতিটা প্রশ্নের উত্তর এক লাইনে, ক্রমে (নমুনার মতো একটা
+#   শব্দে)।
+#   3. npm run test:l21।
+# কোথায় লিখবে: নিচে ✏️ চিহ্ন দেওয়া জায়গা থেকে।
+# যাচাই: js-practice folder থেকে terminal-এ  npm run test:l21
+# পুরো নির্দেশ আর উদাহরণ: এই folder-এর README.md
+#
+# 1. এক-দুই লাইনে: কী করে, কার জন্য
+# 2. install: `git clone`, `npm install`, `.env.example` থেকে `.env`
+# 3. প্রতিটা command-এর উদাহরণ আর output
+# 4. নিজের `.env`-এর আসল মান
+# 5. test আর lint চালানোর command
+# 6. data কোথায় থাকে (`DATA_FILE`), git-এ যায় না
+# 7. পুরো code কপি করে README-তে
+# উত্তর নিচে, প্রতি লাইনে একটা:

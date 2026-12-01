@@ -1,0 +1,13 @@
+# কাজ: কোন package নেবে?
+# কী করবে: README-র চারটা package-এর বিবরণ পড়ে প্রতিটার জন্য লেখো নাও বা
+# নিও না, পাঁচ প্রশ্নের নিয়মে।
+# কীভাবে: আগে code পড়ো, চালাবে না। নিচে output-এর প্রতিটা লাইন ক্রমে লেখো।
+# তারপর চালিয়ে মেলাও।
+# যাচাই: js-practice folder থেকে terminal-এ  npm run test:l17
+# পুরো নির্দেশ আর উদাহরণ: এই folder-এর README.md
+#
+# 1. `dayjs`: তারিখ সাজানো; সাপ্তাহিক download 2 কোটির বেশি; শেষ update 3 সপ্তাহ আগে; dependency 0।
+# 2. `is-even-number`: একটা সংখ্যা জোড় কিনা বলে (`n % 2 === 0`-এর কাজ); dependency 3টা।
+# 3. `picocolor` (s ছাড়া): নতুন, download 40; বিবরণ "colors for terminal"; README নেই।
+# 4. `left-pad-ultra`: শেষ update 6 বছর আগে; issue-তে লেখা "maintainer গায়েব"; বিকল্প `String.prototype.padStart` আছে।
+# উত্তর নিচে, প্রতি লাইনে একটা:

@@ -1,0 +1,13 @@
+const a = { title: "বাজার", customer: { name: "নীলা" } };
+const b = a;
+const c = { ...a };
+b.title = "রান্না";
+c.title = "হিসাব";
+c.customer.name = "সুমি";
+console.log(a.title);
+console.log(c.title);
+console.log(a.customer.name);
+let x = 5;
+let y = x;
+y = 7;
+console.log(x);

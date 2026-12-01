@@ -1,0 +1,16 @@
+# কাজ: Capstone-এর পথ, ক্রমে
+# কী করবে: নিচের কাজগুলো কোন ক্রমে করবে? প্রতিটার পাশে ক্রমের সংখ্যা (1–7)
+# লেখো, প্রশ্নের ক্রমে।
+# কীভাবে: আগে code পড়ো, চালাবে না। নিচে output-এর প্রতিটা লাইন ক্রমে লেখো।
+# তারপর চালিয়ে মেলাও।
+# যাচাই: js-practice folder থেকে terminal-এ  npm run test:l21
+# পুরো নির্দেশ আর উদাহরণ: এই folder-এর README.md
+#
+# 1. PR খোলা, description-এ `Closes #n`
+# 2. GitHub-এ Issue, checklist সহ
+# 3. `git tag v1.0.0` আর `git push --tags`
+# 4. `git switch -c feature/capstone`
+# 5. প্রতিদিন ছোট commit (`feat:`, `test:`, `fix:`)
+# 6. Actions সবুজ হলে merge
+# 7. README আর CI-এর file
+# উত্তর নিচে, প্রতি লাইনে একটা:

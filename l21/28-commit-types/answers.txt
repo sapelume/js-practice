@@ -1,0 +1,18 @@
+# কাজ: চ্যালেঞ্জ: commit-এর ধরন
+# কী করবে: প্রতিটা বদলের commit message শুরু হবে কোন type দিয়ে? feat, fix,
+# test, docs, refactor, chore।
+# কীভাবে: ধাপ দেওয়া নেই। README-র লক্ষ্য আর উদাহরণ দেখে নিজে ঠিক করো।
+# আটকালে Live AI Mentor-কে জিজ্ঞেস করো।
+# কোথায় লিখবে: নিচে ✏️ চিহ্ন দেওয়া জায়গা থেকে।
+# যাচাই: js-practice folder থেকে terminal-এ  npm run test:l21
+# পুরো নির্দেশ আর উদাহরণ: এই folder-এর README.md
+#
+# 1. `task edit` command যোগ
+# 2. খালি title-এ crash হচ্ছিল, ঠিক করলাম
+# 3. due date-এর কিনারার 4টা test
+# 4. README-তে install-এর ধাপ
+# 5. cli.js-এর দুই জায়গার id-যাচাই এক function-এ
+# 6. ESLint-এর config আর CI file
+# 7. `--sort due` option
+# 8. stats-এ শতাংশ ভুল গোল হচ্ছিল
+# উত্তর নিচে, প্রতি লাইনে একটা:

@@ -1,0 +1,112 @@
+/* Sapelume · L20-এর practice page-গুলোর তৈরি চেহারা।
+   এই file বদলানোর দরকার নেই। তোমার কাজ main.js-এ।
+   সব selector :where() দিয়ে লেখা, তাই প্রতিটা কাজের নিজের <style> (যেমন .done, .highlight, html.dark) সবসময় জেতে। */
+
+:where(html) {
+  --ui-accent: #5b4cf0;
+  --ui-accent-soft: #ecebff;
+  --ui-line: #dcdcea;
+  --ui-muted: #62647d;
+  --ui-bad: #c8333f;
+  --ui-surface: #ffffff;
+  --ui-radius: 12px;
+  background: #f6f6fb;
+  color: #191a2e;
+  font: 17px/1.6 "Hind Siliguri", "Noto Sans Bengali", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+:where(body) {
+  max-width: 640px;
+  margin: 40px auto;
+  padding: 28px 28px 32px;
+  background: var(--ui-surface);
+  border: 1px solid var(--ui-line);
+  border-radius: 18px;
+  box-shadow: 0 1px 2px rgb(20 20 50 / 6%), 0 10px 30px rgb(20 20 50 / 7%);
+}
+
+:where(h1, h2) { margin: 0 0 16px; line-height: 1.25; letter-spacing: -0.01em; }
+:where(h1) { font-size: 1.6rem; }
+:where(h2) { font-size: 1.35rem; }
+:where(p) { margin: 10px 0; }
+
+:where(form) { display: flex; flex-wrap: wrap; gap: 10px 12px; align-items: flex-end; margin: 0 0 16px; }
+:where(form label) { flex-basis: 100%; margin-bottom: -6px; font-size: 0.85rem; font-weight: 600; color: var(--ui-muted); }
+:where(input, select, textarea) {
+  font: inherit;
+  color: inherit;
+  flex: 1 1 180px;
+  min-height: 44px;
+  padding: 0.45em 0.75em;
+  border: 1px solid var(--ui-line);
+  border-radius: 10px;
+  background: #fafaff;
+}
+:where(input[aria-invalid="true"]) { border-color: var(--ui-bad); background: #fff5f6; }
+
+:where(button) {
+  font: inherit;
+  font-weight: 600;
+  min-height: 44px;
+  padding: 0.45em 1.1em;
+  border: 0;
+  border-radius: 10px;
+  background: var(--ui-accent);
+  color: #fff;
+  cursor: pointer;
+}
+:where(button:hover) { filter: brightness(0.93); }
+:where(button[type="button"]:not([aria-pressed])) { background: var(--ui-accent-soft); color: var(--ui-accent); }
+:where(button[aria-pressed="true"]) { background: var(--ui-accent); color: #fff; }
+:where(button[aria-pressed="false"]) { background: var(--ui-accent-soft); color: var(--ui-accent); }
+:where(button:focus-visible, input:focus-visible, select:focus-visible, a:focus-visible) {
+  outline: 3px solid color-mix(in srgb, var(--ui-accent) 45%, transparent);
+  outline-offset: 2px;
+}
+
+:where(ul, ol) { list-style: none; padding: 0; margin: 12px 0; display: flex; flex-direction: column; gap: 8px; }
+:where(li) {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  border: 1px solid var(--ui-line);
+  border-radius: var(--ui-radius);
+  background: #fcfcff;
+}
+:where(li button) { min-height: 34px; padding: 0.2em 0.8em; font-size: 0.9rem; margin-inline-start: auto; }
+
+:where([role="alert"]) { color: var(--ui-bad); font-weight: 600; min-height: 1.6em; }
+:where([role="status"]) { color: var(--ui-muted); font-weight: 600; }
+
+:where(table) { width: 100%; border-collapse: collapse; margin: 12px 0; }
+:where(th, td) { text-align: start; padding: 8px 10px; border-bottom: 1px solid var(--ui-line); }
+:where(th) { color: var(--ui-muted); font-size: 0.9rem; }
+
+:where(figure) { margin: 0 0 16px; padding: 22px 24px; border-radius: var(--ui-radius); background: var(--ui-accent-soft); }
+:where(blockquote) { margin: 0; font-size: 1.25rem; font-weight: 600; }
+:where(figcaption) { margin-top: 10px; color: var(--ui-muted); }
+:where(figcaption:not(:empty))::before { content: "— "; }
+
+:where([role="group"]) { display: inline-flex; align-items: center; gap: 12px; }
+
+:where(a) { color: var(--ui-accent); }
+:where(code) { font-family: ui-monospace, Consolas, monospace; background: var(--ui-accent-soft); padding: 0 0.3em; border-radius: 6px; }
+
+/* কাজের নিজের dark mode (html.dark) চালু হলে card-ও অন্ধকার হয় */
+:where(html.dark) {
+  --ui-accent: #9a90ff;
+  --ui-accent-soft: #2a2950;
+  --ui-line: #34385a;
+  --ui-muted: #a9acc8;
+  --ui-bad: #ff7b86;
+  --ui-surface: #1c1f33;
+}
+:where(html.dark) :where(input, select, textarea, li) { background: #23263d; color: inherit; }
+:where(html.dark) :where(body) { box-shadow: none; }
+
+:where(.error) { color: var(--ui-bad); font-weight: 600; }
+
+@media (max-width: 680px) {
+  :where(body) { margin: 0; border-radius: 0; border: 0; min-height: 100vh; padding: 20px 16px; }
+}

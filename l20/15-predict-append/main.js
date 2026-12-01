@@ -1,0 +1,12 @@
+const a = document.querySelector("#a");
+const b = document.querySelector("#b");
+const first = a.querySelector("li");
+b.append(first);
+console.log(a.children.length, b.children.length);
+const li = document.createElement("li");
+li.textContent = "চার";
+console.log(document.querySelectorAll("li").length);
+a.append(li);
+console.log(a.textContent);
+b.replaceChildren();
+console.log(b.children.length, document.querySelectorAll("li").length);

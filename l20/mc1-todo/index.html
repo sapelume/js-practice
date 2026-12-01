@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>todo</title>
+  <link rel="stylesheet" href="../ui.css">
+  <style>
+    .done span { text-decoration: line-through; opacity: .6; }
+  </style>
+</head>
+<body>
+  <h2>আজকের কাজ</h2>
+  <form id="add">
+    <label for="title">নতুন কাজ</label>
+    <input id="title" name="title">
+    <button type="submit">যোগ করো</button>
+  </form>
+  <ul id="list"></ul>
+  <p id="left" role="status" aria-live="polite">0টা বাকি</p>
+  <script type="module" src="main.js"></script>
+</body>
+</html>

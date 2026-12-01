@@ -1,0 +1,12 @@
+const test = require("node:test");
+const assert = require("node:assert");
+const path = require("node:path");
+const { run, runsClean, expectLines, expectError, source, answers, expectCall, evalIn, expectLogs } = require("../../tools/check.js");
+const F = (n) => path.join(__dirname, n);
+
+test("[l16/25-urgent-titles] ফল: urgentTitles([{\"id\": 1, \"title\": \"বাজার করা\", \"priority\": \"high\", \"don", () => {
+  assert.strictEqual(evalIn(F("urgent.js"), "JSON.stringify(urgentTitles([{\"id\": 1, \"title\": \"বাজার করা\", \"priority\": \"high\", \"done\": false, \"due\": \"2026-12-01\"}, {\"id\": 2, \"title\": \"রান্না\", \"priority\": \"medium\", \"done\": true, \"due\": \"2026-12-02\"}, {\"id\": 3, \"title\": \"হিসাব মেলানো\", \"priority\": \"low\", \"done\": false, \"due\": \"2026-12-05\"}, {\"id\": 4, \"title\": \"গ্যাসের বিল\", \"priority\": \"high\", \"done\": false, \"due\": \"2026-12-10\"}]))").value, "[\"গ্যাসের বিল\",\"বাজার করা\"]", "`JSON.stringify(urgentTitles([{\"id\": 1, \"title\": \"বাজার করা\", \"priority\": \"high\", \"done\": false, \"due\": \"2026-12-01\"}, {\"id\": 2, \"title\": \"রান্না\", \"priority\": \"medium\", \"done\": true, \"due\": \"2026-12-02\"}, {\"id\": 3, \"title\": \"হিসাব মেলানো\", \"priority\": \"low\", \"done\": false, \"due\": \"2026-12-05\"}, {\"id\": 4, \"title\": \"গ্যাসের বিল\", \"priority\": \"high\", \"done\": false, \"due\": \"2026-12-10\"}]))` → আশা ছিল \"[\\\"গ্যাসের বিল\\\",\\\"বাজার করা\\\"]\"");
+});
+test("[l16/25-urgent-titles] ফল: urgentTitles([{\"id\": 2, \"title\": \"রান্না\", \"priority\": \"medium\", \"done", () => {
+  assert.strictEqual(evalIn(F("urgent.js"), "JSON.stringify(urgentTitles([{\"id\": 2, \"title\": \"রান্না\", \"priority\": \"medium\", \"done\": true, \"due\": \"2026-12-02\"}]))").value, "[]", "`JSON.stringify(urgentTitles([{\"id\": 2, \"title\": \"রান্না\", \"priority\": \"medium\", \"done\": true, \"due\": \"2026-12-02\"}]))` → আশা ছিল \"[]\"");
+});

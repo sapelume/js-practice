@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>account</title>
+  <link rel="stylesheet" href="../ui.css">
+</head>
+<body>
+  <form id="account" novalidate>
+    <label for="user">Username</label>
+    <input id="user" name="user">
+    <p class="error" id="user-error"></p>
+    <label for="pass">Password</label>
+    <input id="pass" name="pass" type="password">
+    <p class="error" id="pass-error"></p>
+    <label for="again">আবার password</label>
+    <input id="again" name="again" type="password">
+    <p class="error" id="again-error"></p>
+    <button type="submit">Account খোলো</button>
+  </form>
+  <p id="status" role="status"></p>
+  <script type="module" src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+const s = new Set(["ক", "খ", "ক"]);
+s.add("খ");
+s.add("গ");
+console.log(s.size);
+console.log(s.has("ক"));
+const m = new Map();
+m.set("নীলা", 2);
+console.log(m.get("নীলা"));
+console.log(m["নীলা"]);
+console.log(m.get("সুমি") ?? 0);
+console.log(JSON.stringify(m));
+console.log(JSON.stringify(Object.fromEntries(m)));

@@ -1,0 +1,11 @@
+localStorage.clear();
+localStorage.setItem("count", 5);
+console.log(typeof localStorage.getItem("count"));
+console.log(localStorage.getItem("count") + 1);
+console.log(Number(localStorage.getItem("count")) + 1);
+console.log(localStorage.getItem("নেই"));
+localStorage.setItem("user", { name: "রিনা" });
+console.log(localStorage.getItem("user"));
+localStorage.setItem("user", JSON.stringify({ name: "রিনা" }));
+console.log(JSON.parse(localStorage.getItem("user")).name);
+console.log(localStorage.length);

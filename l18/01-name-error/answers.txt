@@ -1,0 +1,16 @@
+# কাজ: Error-এর নাম বলো
+# কী করবে: প্রতিটা code চালালে কোন error আসবে? নাম লেখো: SyntaxError,
+# ReferenceError, TypeError বা RangeError।
+# কীভাবে: আগে code পড়ো, চালাবে না। নিচে output-এর প্রতিটা লাইন ক্রমে লেখো।
+# তারপর চালিয়ে মেলাও।
+# যাচাই: js-practice folder থেকে terminal-এ  npm run test:l18
+# পুরো নির্দেশ আর উদাহরণ: এই folder-এর README.md
+#
+# 1. `console.log(totl);  // variable-এর নাম total`
+# 2. `const t = undefined; console.log(t.title);`
+# 3. `const x = ;`
+# 4. `const list = new Array(-1);`
+# 5. `const n = 5; n = 6;`
+# 6. `"রিনা".toUppercase();`
+# 7. `"-".repeat(-3);`
+# উত্তর নিচে, প্রতি লাইনে একটা:

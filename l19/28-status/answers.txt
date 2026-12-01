@@ -1,0 +1,14 @@
+# কাজ: ok, status, আর কখন error
+# কী করবে: প্রতিটা প্রশ্নের উত্তর এক শব্দে: true/false, বা হ্যাঁ/না।
+# কীভাবে: আগে code পড়ো, চালাবে না। নিচে output-এর প্রতিটা লাইন ক্রমে লেখো।
+# তারপর চালিয়ে মেলাও।
+# যাচাই: js-practice folder থেকে terminal-এ  npm run test:l19
+# পুরো নির্দেশ আর উদাহরণ: এই folder-এর README.md
+#
+# 1. status 200 হলে `res.ok`?
+# 2. status 201 হলে `res.ok`?
+# 3. status 404 হলে `res.ok`?
+# 4. status 500 হলে `res.ok`?
+# 5. 404 উত্তর এলে `await fetch(...)` কি নিজে error ছোঁড়ে?
+# 6. net একেবারে বন্ধ থাকলে `await fetch(...)` কি error ছোঁড়ে?
+# উত্তর নিচে, প্রতি লাইনে একটা:

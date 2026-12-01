@@ -1,0 +1,38 @@
+{
+  "name": "js-practice",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sapelume M1: JavaScript practice, প্রতিটা কাজের test সহ",
+  "type": "commonjs",
+  "scripts": {
+    "test:l09": "node --test --test-reporter=spec \"l09/**/*.test.js\"",
+    "test": "node --test --test-reporter=spec \"l*/**/*.test.js\"",
+    "test:l10": "node --test --test-reporter=spec \"l10/**/*.test.js\"",
+    "test:l11": "node --test --test-reporter=spec \"l11/**/*.test.js\"",
+    "test:l12": "node --test --test-reporter=spec \"l12/**/*.test.js\"",
+    "test:l13": "node --test --test-reporter=spec \"l13/**/*.test.js\"",
+    "watch:l13": "node --test --watch --test-reporter=spec \"l13/**/*.test.js\"",
+    "test:l14": "node --test --test-reporter=spec \"l14/**/*.test.js\"",
+    "watch:l14": "node --test --watch --test-reporter=spec \"l14/**/*.test.js\"",
+    "test:l15": "node --test --test-reporter=spec \"l15/**/*.test.js\"",
+    "watch:l15": "node --test --watch --test-reporter=spec \"l15/**/*.test.js\"",
+    "test:l16": "node --test --test-reporter=spec \"l16/**/*.test.js\"",
+    "watch:l16": "node --test --watch --test-reporter=spec \"l16/**/*.test.js\"",
+    "test:l17": "node --test --test-reporter=spec \"l17/**/*.test.js\"",
+    "watch:l17": "node --test --watch --test-reporter=spec \"l17/**/*.test.js\"",
+    "test:l18": "node --test --test-reporter=spec \"l18/**/*.test.js\"",
+    "watch:l18": "node --test --watch --test-reporter=spec \"l18/**/*.test.js\"",
+    "test:l19": "node --test --test-reporter=spec \"l19/**/*.test.js\"",
+    "watch:l19": "node --test --watch --test-reporter=spec \"l19/**/*.test.js\"",
+    "test:l20": "node --test --test-reporter=spec \"l20/**/*.test.js\"",
+    "watch:l20": "node --test --watch --test-reporter=spec \"l20/**/*.test.js\"",
+    "test:l21": "node --test --test-reporter=spec \"l21/**/*.test.js\"",
+    "watch:l21": "node --test --watch --test-reporter=spec \"l21/**/*.test.js\""
+  },
+  "dependencies": {
+    "picocolors": "^1.1.1"
+  },
+  "devDependencies": {
+    "jsdom": "^26.1.0"
+  }
+}
